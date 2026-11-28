@@ -42,21 +42,19 @@
 ## Tech Stack
 
 **Languages**  
-<img src="https://skillicons.dev/icons?i=python,js,c,ts&theme=dark" alt="Python, JavaScript, C, and TypeScript icons; TypeScript is a suggested addition to review" width="200" height="48" />
+<img src="https://skillicons.dev/icons?i=python,js,c,ts&theme=dark" alt="Python, JavaScript, C, and TypeScript icons" width="200" height="48" />
 
 **Frontend**  
-<img src="https://skillicons.dev/icons?i=html,css,react&theme=dark" alt="HTML, CSS, and React icons; React is a suggested addition to review" width="150" height="48" />
+<img src="https://skillicons.dev/icons?i=html,css,react&theme=dark" alt="HTML, CSS, and React icons" width="150" height="48" />
 
 **Backend**  
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,django&theme=dark" alt="Node.js, Express, FastAPI, and Django icons; Express, FastAPI, and Django are suggested additions to review" width="200" height="48" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,django&theme=dark" alt="Node.js, Express, FastAPI, and Django icons" width="200" height="48" />
 
 **AI/ML & Data**  
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres&theme=dark" alt="MongoDB, MySQL, and PostgreSQL icons; MySQL and PostgreSQL are suggested additions to review" width="150" height="48" />
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres&theme=dark" alt="MongoDB, MySQL, and PostgreSQL icons" width="150" height="48" />
 
 **Tools & DevOps**  
-<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,linux,kubernetes&theme=dark" alt="Git, GitHub, VS Code, Docker, Linux, and Kubernetes icons; Docker and Linux are suggested additions to review" width="300" height="48" />
-
-<sub>Suggested additions to review: TypeScript, React, Express, FastAPI, Django, MySQL, PostgreSQL, Docker, Linux, and Kubernetes.</sub>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,linux,kubernetes&theme=dark" alt="Git, GitHub, VS Code, Docker, Linux, and Kubernetes icons" width="300" height="48" />
 
 <!-- GITHUB ANALYTICS -->
 ## GitHub Analytics
