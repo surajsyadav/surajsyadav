@@ -26,7 +26,7 @@
     <td>
       <p>• I build practical software and enjoy taking ideas from concept to working application.</p>
       <p>• I work with Python, JavaScript, and web technologies.</p>
-      <p>• I’m exploring AI-powered applications and backend development.</p>
+      <p>• I’m exploring AI-powered applications, including agentic AI, and backend development.</p>
       <p>• I value hands-on problem solving, continuous learning, and writing useful software.</p>
       <p>• I’m open to collaborating on thoughtful, interesting development projects.</p>
     </td>
@@ -36,7 +36,7 @@
   </tr>
 </table>
 
-**Currently:** Learning AI and backend development · Building practical applications · Open to interesting collaborations
+**Currently:** Learning agentic AI and backend development · Building practical applications · Open to interesting collaborations
 
 <!-- TECH STACK -->
 ## Tech Stack
