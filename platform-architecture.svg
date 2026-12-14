@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="700" viewBox="0 0 1180 700" role="img" aria-labelledby="title desc">
+  <title id="title">Trading platform engineering architecture</title>
+  <desc id="desc">Architecture overview of applications, AI services, MCP tools, data workflows and PostgreSQL.</desc>
+  <rect width="1180" height="700" fill="#F8FAFD"/>
+
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <text x="40" y="46" font-size="30" font-weight="800" fill="#172235">Trading platform engineering</text>
+    <text x="40" y="70" font-size="14" fill="#64748B">Applications, market intelligence and governed data — one connected platform.</text>
+
+    <g fill="#F7F9FC" stroke-width="2">
+      <g transform="translate(40 98)">
+        <rect width="340" height="160" rx="16" fill="#FFFFFF" stroke="#6558B8"/>
+        <text x="20" y="34" font-size="17" font-weight="800" fill="#6558B8">Platform experience</text>
+        <text x="20" y="67" font-size="13" fill="#4C5A70">React + FastAPI applications</text>
+        <text x="20" y="91" font-size="13" fill="#4C5A70">Microsoft SSO · Docker · CI/CD</text>
+        <rect x="20" y="118" width="106" height="24" rx="12" fill="#6558B8"/>
+        <text x="73" y="134" text-anchor="middle" font-size="10" font-weight="800" fill="#FFFFFF">APPLICATIONS</text>
+      </g>
+
+      <g transform="translate(420 98)">
+        <rect width="340" height="160" rx="16" fill="#FFFFFF" stroke="#087FCA"/>
+        <text x="20" y="34" font-size="17" font-weight="800" fill="#087FCA">AI market research</text>
+        <text x="20" y="67" font-size="13" fill="#4C5A70">Claude · Structured outputs</text>
+        <text x="20" y="91" font-size="13" fill="#4C5A70">Caching · Parallel retrieval · Charts</text>
+        <rect x="20" y="118" width="106" height="24" rx="12" fill="#087FCA"/>
+        <text x="73" y="134" text-anchor="middle" font-size="10" font-weight="800" fill="#FFFFFF">INTELLIGENCE</text>
+      </g>
+
+      <g transform="translate(800 98)">
+        <rect width="340" height="160" rx="16" fill="#FFFFFF" stroke="#E56B24"/>
+        <text x="20" y="34" font-size="17" font-weight="800" fill="#E56B24">MCP integration hub</text>
+        <text x="20" y="67" font-size="13" fill="#4C5A70">48 tools · Per-person access</text>
+        <text x="20" y="91" font-size="13" fill="#4C5A70">API keys · Audit logs · RAG</text>
+        <rect x="20" y="118" width="106" height="24" rx="12" fill="#E56B24"/>
+        <text x="73" y="134" text-anchor="middle" font-size="10" font-weight="800" fill="#FFFFFF">48 MCP TOOLS</text>
+      </g>
+    </g>
+
+    <g stroke="#9AABC0" stroke-width="2" fill="none">
+      <path d="M380 178H420"/>
+      <path d="M760 178H800"/>
+      <path d="M590 258V286"/>
+      <path d="M970 258V286"/>
+      <path d="M590 446V474"/>
+    </g>
+    <g fill="#9AABC0" stroke="none">
+      <path d="M420 178l-9-5v10z"/><path d="M800 178l-9-5v10z"/>
+      <path d="M590 286l-5-9h10z"/><path d="M970 286l-5-9h10z"/>
+      <path d="M590 474l-5-9h10z"/>
+    </g>
+
+    <g fill="#F7F9FC" stroke-width="2">
+      <g transform="translate(40 286)">
+        <rect width="340" height="160" rx="16" fill="#FFFFFF" stroke="#6558B8"/>
+        <text x="20" y="34" font-size="17" font-weight="800" fill="#6558B8">AI research workspace</text>
+        <text x="20" y="67" font-size="13" fill="#4C5A70">Publish · Review · Version</text>
+        <text x="20" y="91" font-size="13" fill="#4C5A70">Usage reporting · API keys</text>
+        <rect x="20" y="118" width="106" height="24" rx="12" fill="#6558B8"/>
+        <text x="73" y="134" text-anchor="middle" font-size="10" font-weight="800" fill="#FFFFFF">WORKFLOW</text>
+      </g>
+
+      <g transform="translate(420 286)">
+        <rect width="340" height="160" rx="16" fill="#FFFFFF" stroke="#188A55"/>
+        <text x="20" y="34" font-size="17" font-weight="800" fill="#188A55">Trading &amp; market analytics</text>
+        <text x="20" y="67" font-size="13" fill="#4C5A70">Scorecards · Scenario pricing</text>
+        <text x="20" y="91" font-size="13" fill="#4C5A70">Hedges · Strategy · Live dashboards</text>
+        <rect x="20" y="118" width="106" height="24" rx="12" fill="#188A55"/>
+        <text x="73" y="134" text-anchor="middle" font-size="10" font-weight="800" fill="#FFFFFF">ANALYTICS</text>
+      </g>
+
+      <g transform="translate(800 286)">
+        <rect width="340" height="160" rx="16" fill="#FFFFFF" stroke="#188A55"/>
+        <text x="20" y="34" font-size="17" font-weight="800" fill="#188A55">Scheduled data platform</text>
+        <text x="20" y="67" font-size="13" fill="#4C5A70">Kubernetes · Transactional loads</text>
+        <text x="20" y="91" font-size="13" fill="#4C5A70">Locks · Logs · Dry runs · Backfills</text>
+        <rect x="20" y="118" width="106" height="24" rx="12" fill="#188A55"/>
+        <text x="73" y="134" text-anchor="middle" font-size="10" font-weight="800" fill="#FFFFFF">DATA RUNNERS</text>
+      </g>
+    </g>
+
+    <g transform="translate(40 474)">
+      <rect width="1100" height="112" rx="16" fill="#FFFFFF" stroke="#4D7DA8" stroke-width="2"/>
+      <text x="20" y="34" font-size="17" font-weight="800" fill="#3E719E">PostgreSQL data foundation</text>
+      <rect x="20" y="54" width="96" height="24" rx="12" fill="#4D7DA8"/>
+      <text x="68" y="70" text-anchor="middle" font-size="10" font-weight="800" fill="#FFFFFF">DATABASE</text>
+      <text x="210" y="70" font-size="13" fill="#4C5A70">40 versioned migrations</text>
+      <text x="470" y="70" font-size="13" fill="#4C5A70">PgBouncer · PgVector</text>
+      <text x="720" y="70" font-size="13" fill="#4C5A70">SQL-controlled access policies</text>
+    </g>
+
+    <g transform="translate(40 610)">
+      <rect width="1100" height="62" rx="14" fill="#FFF8F3" stroke="#F08A45" stroke-width="2"/>
+      <text x="20" y="38" font-size="16" font-weight="800" fill="#D85C17">Built with control</text>
+      <text x="190" y="38" font-size="13" fill="#59677A">Secure access · Auditable operations · Grounded data · Transactional pipelines</text>
+    </g>
+  </g>
+</svg>
