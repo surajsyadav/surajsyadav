@@ -11,7 +11,6 @@
   <a href="https://www.linkedin.com/in/ssuraj-yadav/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00D9FF" alt="LinkedIn" height="28" /></a>
   <a href="https://leetcode.com/u/sup_sur143/"><img src="https://img.shields.io/badge/LeetCode-0D1117?style=for-the-badge&logo=leetcode&logoColor=00D9FF" alt="LeetCode" height="28" /></a>
   <a href="https://auth.geeksforgeeks.org/user/edm19b058"><img src="https://img.shields.io/badge/GeeksforGeeks-0D1117?style=for-the-badge&logo=geeksforgeeks&logoColor=00D9FF" alt="GeeksforGeeks" height="28" /></a>
-  <a href="YOUR_PORTFOLIO_OR_EMAIL_URL"><img src="https://img.shields.io/badge/Portfolio%20%2F%20Email-0D1117?style=for-the-badge&logo=maildotru&logoColor=00D9FF" alt="Portfolio or email" height="28" /></a>
 </p>
 
 <p align="center">
@@ -24,31 +23,41 @@
 <table>
   <tr>
     <td>
-      <p>• I build practical software and enjoy taking ideas from concept to working application.</p>
-      <p>• I work with Python, JavaScript, and web technologies.</p>
-      <p>• I’m exploring AI-powered applications, including agentic AI, and backend development.</p>
-      <p>• I value hands-on problem solving, continuous learning, and writing useful software.</p>
-      <p>• I’m open to collaborating on thoughtful, interesting development projects.</p>
+      <p>• Software developer building production platforms with Python, FastAPI, React, PostgreSQL and Kubernetes.</p>
+      <p>• Working on agentic AI, MCP integrations, RAG search, data pipelines and secure enterprise authentication.</p>
+      <p>• Interested in turning complex financial and operational workflows into reliable, accessible applications.</p>
+      <p>• I value secure-by-default systems, measurable outcomes, clean data models and continuous learning.</p>
     </td>
     <td align="center">
-      <img src="https://skillicons.dev/icons?i=python,js,html,css&theme=dark" alt="Python, JavaScript, HTML, and CSS icons" width="180" height="48" />
+      <img src="https://skillicons.dev/icons?i=python,js,react,postgres&theme=dark" alt="Python, JavaScript, React, and PostgreSQL icons" width="180" height="48" />
     </td>
   </tr>
 </table>
 
-**Currently:** Learning agentic AI and backend development · Building practical applications · Open to interesting collaborations
+**Currently:** Developing enterprise trading tools, AI-assisted research systems and secure MCP integrations.
+
+<!-- RECENT WORK -->
+## Recent Work
+
+- **Internal trading application platform** — Built and maintained a single-deployment platform for several React and FastAPI applications, with Microsoft SSO, Docker images and CI/CD pipelines.
+- **AI market research engine** — Developed an agentic AI workflow with Claude, structured outputs, prompt caching, MCP tools, parallel data retrieval and source-grounded chart generation.
+- **AI research workspace** — Delivered document publishing, review and versioning workflows, personal API key management, usage reporting and SQL-controlled read/publish permissions.
+- **Trading and market analytics** — Built trader scorecards and leaderboards, central-bank scenario pricing, hedge finding, strategy-building tools and live money-market dashboards.
+- **MCP integration hub** — Designed a unified MCP server with 48 tools across multiple applications, per-person authorization and API keys, audit logging, RAG search and cross-protocol support.
+- **Scheduled data platform** — Built Kubernetes-based data runners with transactional loads, locking, run logs, dry runs, backfills, freshness checks and market-data integrations.
+- **Database engineering** — Designed PostgreSQL schemas and 40 versioned migrations, rebuilt production database deployments and integrated PgBouncer, PgVector and data-access policies.
 
 <!-- TECH STACK -->
 ## Tech Stack
 
 **Languages**  
-<img src="https://skillicons.dev/icons?i=python,js,c,ts&theme=dark" alt="Python, JavaScript, C, and TypeScript icons" width="200" height="48" />
+<img src="https://skillicons.dev/icons?i=python,js,ts&theme=dark" alt="Python, JavaScript, and TypeScript icons" width="150" height="48" />
 
 **Frontend**  
-<img src="https://skillicons.dev/icons?i=html,css,react&theme=dark" alt="HTML, CSS, and React icons" width="150" height="48" />
+<img src="https://skillicons.dev/icons?i=html,css,react,vite&theme=dark" alt="HTML, CSS, React, and Vite icons" width="200" height="48" />
 
 **Backend**  
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,django&theme=dark" alt="Node.js, Express, FastAPI, and Django icons" width="200" height="48" />
+<img src="https://skillicons.dev/icons?i=nodejs,fastapi&theme=dark" alt="Node.js and FastAPI icons" width="100" height="48" />
 
 **AI/ML & Data**  
 <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres&theme=dark" alt="MongoDB, MySQL, and PostgreSQL icons" width="150" height="48" />
