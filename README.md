@@ -39,54 +39,12 @@
 <!-- RECENT WORK -->
 ## Platform Architecture
 
-```mermaid
-flowchart LR
-    classDef app fill:#F8FAFC,stroke:#6558B8,stroke-width:2px,color:#172235
-    classDef ai fill:#F8FAFC,stroke:#087FCA,stroke-width:2px,color:#086AA8
-    classDef tool fill:#FFF8F3,stroke:#E56B24,stroke-width:2px,color:#C95216
-    classDef data fill:#F7FCF9,stroke:#188A55,stroke-width:2px,color:#177548
-
-    subgraph TOP[Applications & Intelligence]
-        direction LR
-        PLATFORM["Internal trading platform<br/>React + FastAPI · Microsoft SSO<br/>Docker · CI/CD"]
-        MARKET["AI market research<br/>Claude · Structured outputs<br/>Prompt caching · Parallel retrieval"]
-        MCP["MCP integration hub<br/>48 tools · 3 applications<br/>Per-person access · Audit logs"]
-    end
-
-    subgraph BOTTOM[Workflows & Data]
-        direction LR
-        WORKSPACE["AI research workspace<br/>Publishing · Review · Versioning<br/>API keys · Usage reporting"]
-        TRADING["Trading & market analytics<br/>Scorecards · Scenario pricing<br/>Hedges · Live dashboards"]
-        RUNNERS["Scheduled data platform<br/>Kubernetes · Transactional loads<br/>Locks · Dry runs · Backfills"]
-        DATABASE["PostgreSQL foundation<br/>40 migrations · PgBouncer<br/>PgVector · SQL access policies"]
-    end
-
-    PLATFORM --> MARKET --> MCP
-    MCP --> WORKSPACE
-    MCP --> TRADING
-    MCP --> RUNNERS
-    WORKSPACE --> DATABASE
-    TRADING --> DATABASE
-    RUNNERS --> DATABASE
-
-    class PLATFORM,WORKSPACE app
-    class MARKET ai
-    class MCP tool
-    class TRADING,RUNNERS,DATABASE data
-```
-
-<details>
-<summary><b>Selected experience</b></summary>
-
-- **Internal trading application platform** — Built and maintained a single-deployment platform for several React and FastAPI applications, with Microsoft SSO, Docker images and CI/CD pipelines.
-- **AI market research engine** — Developed an agentic AI workflow with Claude, structured outputs, prompt caching, MCP tools, parallel data retrieval and source-grounded chart generation.
-- **AI research workspace** — Delivered document publishing, review and versioning workflows, personal API key management, usage reporting and SQL-controlled read/publish permissions.
-- **Trading and market analytics** — Built trader scorecards and leaderboards, central-bank scenario pricing, hedge finding, strategy-building tools and live money-market dashboards.
-- **MCP integration hub** — Designed a unified MCP server with 48 tools across multiple applications, per-person authorization and API keys, audit logging, RAG search and cross-protocol support.
-- **Scheduled data platform** — Built Kubernetes-based data runners with transactional loads, locking, run logs, dry runs, backfills, freshness checks and market-data integrations.
-- **Database engineering** — Designed PostgreSQL schemas and 40 versioned migrations, rebuilt production database deployments and integrated PgBouncer, PgVector and data-access policies.
-
-</details>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./platform-architecture.svg" />
+    <img src="./platform-architecture.svg" alt="Trading platform engineering architecture: applications, AI market research, MCP tools, analytics, data runners and PostgreSQL" width="100%" />
+  </picture>
+</p>
 
 <!-- TECH STACK -->
 ## Tech Stack
